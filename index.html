@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Widget</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="widget">
+      <h1>🌤️ Weather Widget</h1>
+      <select id="citySelect">
+        <option value="">Select a capital city</option>
+        <option value="Cairo">Cairo</option>
+        <option value="London">London</option>
+        <option value="Paris">Paris</option>
+        <option value="Tokyo">Tokyo</option>
+        <option value="Washington, D.C.">Washington, D.C.</option>
+        <option value="Berlin">Berlin</option>
+        <option value="Canberra">Canberra</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Brasília">Brasília</option>
+        <option value="Ottawa">Ottawa</option>
+      </select>
+      <button id="searchBtn">Search</button>
+
+      <div id="weatherDisplay" class="weather">
+        <i id="weatherIcon" class="fas fa-cloud"></i>
+        <div>
+          <h2 id="cityName">--</h2>
+          <p id="temperature">-- °C</p>
+          <p id="condition">--</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
